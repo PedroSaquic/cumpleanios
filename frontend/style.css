@@ -259,13 +259,13 @@ button:hover {
 
 .respuesta-confirmada {
     color: #0752a5;
-    font-size: 20px;
+    font-size: 26px;
     font-family: "Jua", sans-serif;
 }
 
 .respuesta-rechazada {
     color: #dc3545;
-    font-size: 20px;
+    font-size: 26px;
     font-family: "Jua", sans-serif;
 }
 
