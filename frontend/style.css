@@ -22,15 +22,16 @@ body {
 
 
 .numero {
+    margin-top: -40px;
     width: 200px;
     height: auto;
+    margin-bottom: 20px;
 
 }
 
 .lobster-regular {
     font-family: "Jua", sans-serif;
-    font-weight: 400;
-    font-style: normal;
+
 }
 
 .contenedor {
@@ -52,7 +53,7 @@ body {
 }
 
 h1 {
-    font-size: 32px;
+    font-size: 40px;
     margin-bottom: 10px;
 }
 
@@ -75,10 +76,12 @@ h2 {
 .dato {
     display: flex;
     align-items: center;
-    background-color: #fff5f7;
     padding: 15px;
     border-radius: 15px;
     margin-bottom: 12px;
+    color: white;
+    font-family: "Bubblegum Sans", sans-serif;
+    font-size: 20px;
 }
 
 .dato span {
@@ -134,16 +137,23 @@ input[type="number"] {
 }
 
 button {
-    width: 100%;
-    margin-top: 25px;
-    padding: 15px;
+    padding: 18px 35px;
+
     border: none;
-    border-radius: 12px;
-    font-size: 20px;
+    border-radius: 10px;
+
+    background: rgb(249, 254, 227);
+    color: #b8601c;
+
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Bubblegum Sans", sans-serif;
+
     cursor: pointer;
-    background-color: #f86c15;
-    color: white;
-    transition: 0.3s;
+
+    box-shadow: 0 5px 20px rgba(217, 255, 0, 0.3);
+
+    transition: transform 0.3s ease;
 }
 
 .Separador {
@@ -185,8 +195,8 @@ button:hover {
 }
 
 .tiempo {
-    background-color: rgba(244, 89, 47, 0.975);
-    color: white;
+    background-color: rgba(244, 228, 47, 0.975);
+    color: rgb(48, 11, 11);
     min-width: 60px;
     padding: 10px 8px;
     border-radius: 12px;

@@ -142,7 +142,7 @@ formulario.addEventListener("submit", async function (evento) {
 
 const fechaCumpleanos =
     new Date(
-        "September 27, 2026 12:00:00"
+        "December 13, 2026 15:00:00"
     ).getTime();
 
 
@@ -221,7 +221,7 @@ const contador = setInterval(function () {
         document.getElementById(
             "contador"
         ).innerHTML =
-            "<h2>🎉 ¡La fiesta ha comenzado! 🎉</h2>";
+            "<center><h2>🎉 ¡La diversión ha comenzado! 🎉</h2></center>";
 
     }
 
