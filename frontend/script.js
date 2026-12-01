@@ -101,7 +101,7 @@ formulario.addEventListener("submit", async function (evento) {
         if (invitado.asistira) {
 
             respuesta.innerHTML =
-                `¡Gracias ${nombre}! 🎉 Tu asistencia ha sido confirmada. <br> <br>` ;
+                `¡Gracias ${nombre}! 🎉 Tu asistencia ha sido confirmada. <br> <br>`;
 
             respuesta.className = "respuesta-confirmada";
             lanzarConfeti();
@@ -129,7 +129,7 @@ formulario.addEventListener("submit", async function (evento) {
         console.error(error);
 
         respuesta.innerHTML =
-    "❌ No se pudo registrar la asistencia.<br> <br>";
+            "❌ No se pudo registrar la asistencia.<br> <br>";
 
     }
 
@@ -321,9 +321,9 @@ function lanzarConfeti() {
 function lanzarEstrellas() {
 
     const estrellas = [
-        "⭐",
+        "🐦",
         "✨",
-        "🌟"
+        "🎁"
     ];
 
     for (let i = 0; i < 18; i++) {

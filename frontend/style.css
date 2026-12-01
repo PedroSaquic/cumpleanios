@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -25,9 +28,9 @@ body {
 }
 
 .lobster-regular {
-  font-family: "Lobster", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Jua", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .contenedor {
@@ -182,7 +185,7 @@ button:hover {
 }
 
 .tiempo {
-    background-color:rgba(244, 89, 47, 0.975);
+    background-color: rgba(244, 89, 47, 0.975);
     color: white;
     min-width: 60px;
     padding: 10px 8px;
@@ -316,11 +319,9 @@ button:hover {
     text-align: center;
 
     background:
-        linear-gradient(
-            rgba(0, 0, 0, 0.45),
-            rgba(0, 0, 0, 0.45)
-        ),
-        url("portada.jpg") center center / cover no-repeat;
+        linear-gradient(rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)),
+        url("portada.svg") center center / cover no-repeat;
 
     transition: opacity 1s ease, visibility 1s ease;
 }
@@ -328,6 +329,8 @@ button:hover {
 .contenido-inicio {
     color: white;
     padding: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
 }
 
 .contenido-inicio h1 {
@@ -341,7 +344,7 @@ button:hover {
 }
 
 .contenido-inicio p {
-    font-size: 20px;
+    font-size: 25px;
     margin-bottom: 35px;
 }
 
@@ -351,17 +354,18 @@ button:hover {
     padding: 18px 35px;
 
     border: none;
-    border-radius: 50px;
+    border-radius: 10px;
 
-    background: white;
-    color: #8b4561;
+    background: rgb(249, 254, 227);
+    color: #b8601c;
 
-    font-size: 18px;
+    font-size: 25px;
     font-weight: bold;
+    font-family: "Bubblegum Sans", sans-serif;
 
     cursor: pointer;
 
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 20px rgba(217, 255, 0, 0.3);
 
     transition: transform 0.3s ease;
 }
@@ -403,5 +407,5 @@ button:hover {
 
     z-index: 999;
 
-    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
 }
